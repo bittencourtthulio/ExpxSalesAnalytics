@@ -1,0 +1,11 @@
+# Dados operacionais — nunca versionar
+clientes/*/
+vendedores/*/
+transcricoes/*
+prospeccao/mapeados.csv
+
+# Preserva a estrutura de pastas vazias
+!**/.gitkeep
+
+# Sistema
+.DS_Store
